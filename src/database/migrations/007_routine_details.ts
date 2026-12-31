@@ -1,0 +1,3 @@
+export default `ALTER TABLE routines ADD COLUMN type TEXT NOT NULL DEFAULT 'libre';
+ALTER TABLE routines ADD COLUMN end_time TEXT NOT NULL DEFAULT '';
+ALTER TABLE routines ADD COLUMN reminder INTEGER NOT NULL DEFAULT 0;`;
